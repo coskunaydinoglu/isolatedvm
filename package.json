@@ -1,0 +1,23 @@
+{
+  "name": "isolated-vm-demo",
+  "version": "1.0.0",
+  "description": "A demo project showing how to use isolated-vm to run JavaScript code in an isolated V8 context",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node examples/advanced-examples.js",
+    "examples": "node examples/quick-examples.js",
+    "all": "npm start && echo '\n--- Advanced Examples ---\n' && npm test && echo '\n--- Quick Examples ---\n' && npm run examples"
+  },
+  "keywords": [
+    "isolated-vm",
+    "v8",
+    "sandbox",
+    "security"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "isolated-vm": "^6.0.2"
+  }
+}
